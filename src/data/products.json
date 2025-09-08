@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "title": "Playera \u00c1frica",
+    "description": "Algod\u00f3n org\u00e1nico, colores vivos.",
+    "price": 199.9,
+    "category": "ropa",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1520975682031-a6a6944a61b7?q=80&w=900&auto=format&fit=crop",
+    "reviews": [
+      {
+        "author": "Lupita",
+        "rating": 5,
+        "comment": "Me encant\u00f3 la calidad!"
+      },
+      {
+        "author": "Carlos",
+        "rating": 4,
+        "comment": "Buen ajuste y color"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Gorra Safari",
+    "description": "Ideal para el sol, ligera y fresca.",
+    "price": 149.0,
+    "category": "accesorios",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1542843137-2351b4d2b941?q=80&w=900&auto=format&fit=crop",
+    "reviews": [
+      {
+        "author": "Nadia",
+        "rating": 5,
+        "comment": "Perfecta para mis paseos."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Coj\u00edn \u00c9tnico",
+    "description": "Decoraci\u00f3n de hogar con patrones africanos.",
+    "price": 220.0,
+    "category": "hogar",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1582582429416-c43d5f1f1a31?q=80&w=900&auto=format&fit=crop",
+    "reviews": [
+      {
+        "author": "Javier",
+        "rating": 5,
+        "comment": "Muy suave y bonito."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Aud\u00edfonos Tribal",
+    "description": "Sonido n\u00edtido con estilo \u00fanico.",
+    "price": 499.0,
+    "category": "gadgets",
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1518442343976-9e3fbf3e0f5b?q=80&w=900&auto=format&fit=crop",
+    "reviews": []
+  },
+  {
+    "id": 5,
+    "title": "Mochila Sahara",
+    "description": "Resistente y c\u00f3moda para viajes.",
+    "price": 379.0,
+    "category": "accesorios",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1520971347562-8f51d2f6b327?q=80&w=900&auto=format&fit=crop",
+    "reviews": [
+      {
+        "author": "Ana",
+        "rating": 5,
+        "comment": "Me acompa\u00f1\u00f3 en todo el viaje!"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+:root { --gap: 16px; --accent: #0ea5e9; --danger: #ef4444; --ok:#16a34a;}
+*{box-sizing:border-box}
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial; background:#0b1220; color:#e5e7eb;}
+a{ color: inherit; text-decoration: none; }
+header { position: sticky; top:0; z-index: 20; background:#0f172aee; backdrop-filter: blur(8px); border-bottom:1px solid #1f2937; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 var(--gap); }
+.row { display:flex; gap: var(--gap); flex-wrap: wrap;}
+.grid { display:grid; gap: var(--gap); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.btn{ cursor:pointer; padding:10px 14px; border-radius:12px; border:1px solid #334155; background:#111827; color:#e5e7eb; }
+.btn:hover{ border-color:#475569; transform: translateY(-1px); }
+.btn.primary{ background: var(--accent); border-color: transparent; color:black; font-weight:600;}
+.btn.danger{ background: var(--danger); border-color: transparent; color:white;}
+.btn.ghost{ background:transparent; border:1px dashed #334155;}
+.card{ border:1px solid #1f2937; border-radius:16px; padding:14px; background:#0f172a; display:flex; flex-direction:column; gap:10px; }
+.price{ font-weight:700; color:#fbbf24; }
+.badge{ font-size:12px; border:1px solid #374151; padding:2px 8px; border-radius:999px; }
+.input{ width:100%; padding:10px 12px; background:#0b1324; border:1px solid #25304a; border-radius:12px; color:#e5e7eb; }
+.field{ display:flex; flex-direction:column; gap:6px; }
+.error{ color:#fca5a5; font-size:12px; }
+.cart-backdrop{ position:fixed; inset:0; background:#0008; opacity:0; pointer-events:none; transition:.2s; }
+.cart-drawer{ position:fixed; top:0; right:-420px; width:360px; max-width:90vw; height:100vh; background:#0f172a; border-left:1px solid #1f2937; padding:16px; transition:.25s; display:flex; flex-direction:column; gap:12px; }
+.cart-drawer.open{ right:0; }
+.cart-backdrop.open{ opacity:1; pointer-events:auto; }
+footer{ border-top:1px solid #1f2937; margin-top:40px; padding:20px 0; color:#94a3b8; font-size:14px;}
+.rating{display:flex; gap:4px; align-items:center}
+.wishlist{position:absolute; top:10px; right:10px; cursor:pointer}
